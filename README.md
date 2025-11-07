@@ -153,4 +153,3 @@ MIT
 ---
 
 Built with ❤️ for the board gaming community
-
